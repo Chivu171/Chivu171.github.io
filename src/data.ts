@@ -15,8 +15,8 @@ export const profile = {
 
 export const stats = [
   { value: 3.47, decimals: 2, suffix: '/4', label: 'GPA at HUST' },
-  { value: 1400, decimals: 0, suffix: '+', label: 'automated tests in LumiLab' },
-  { value: 5, decimals: 0, suffix: '×', label: 'faster than PEGASUS at near-equal quality' },
+  { value: 4, decimals: 0, suffix: '', label: 'AI projects built, solo and in teams' },
+  { value: 7, decimals: 1, suffix: '', label: 'IELTS · I also speak French (B1)' },
   { value: 3, decimals: 0, suffix: 'rd', label: 'prize, Cloud Programming World Cup (Japan)' },
 ]
 

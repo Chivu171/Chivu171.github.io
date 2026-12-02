@@ -156,7 +156,7 @@ function ProfileCard() {
   const bars = [
     { k: 'GPA', label: '3.47 / 4', pct: 87, color: 'var(--color-pink)' },
     { k: 'PROJECTS', label: '4 shipped', pct: 80, color: 'var(--color-sky)' },
-    { k: 'TESTS', label: '1,400+', pct: 93, color: 'var(--color-mint)' },
+    { k: 'IELTS', label: '7.0 / 9', pct: 78, color: 'var(--color-mint)' },
   ]
   return (
     <div className="relative mx-auto w-full max-w-[380px] pt-6">
