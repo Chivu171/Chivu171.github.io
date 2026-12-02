@@ -64,6 +64,15 @@ function Star({ className = '', color = 'var(--color-sun)', size = 28, style }: 
   )
 }
 
+function Metric({ value, label, color }: { value: string; label: string; color: string }) {
+  return (
+    <div className="mt-4 inline-flex w-fit items-baseline gap-2.5 rounded-2xl border-[2.5px] border-ink px-4 py-2 shadow-[3px_3px_0_0_var(--color-ink)]" style={{ background: color }}>
+      <span className="font-display text-[28px] font-bold leading-none text-ink">{value}</span>
+      <span className="text-[14px] font-bold text-ink-soft">{label}</span>
+    </div>
+  )
+}
+
 function Chip({ children }: { children: ReactNode }) {
   return (
     <span className="inline-flex items-center rounded-full border-2 border-ink/15 bg-paper px-2.5 py-0.5 font-mono text-[12px] leading-5 text-ink-soft">
@@ -352,6 +361,7 @@ function Research() {
                 <div className="flex flex-1 flex-col p-6">
                   <h3 className="text-[23px] font-semibold leading-snug text-ink">{r.title}</h3>
                   <p className="mt-1 text-[14px] font-bold text-ink-muted">{r.subtitle}</p>
+                  {r.metric && <Metric value={r.metric.value} label={r.metric.label} color={a.soft} />}
                   <ul className="mt-5 space-y-3">
                     {r.points.map((p) => (
                       <li key={p} className="flex gap-3 text-[15px] leading-relaxed text-ink-soft">
@@ -453,6 +463,7 @@ function Projects() {
                       </a>
                     )}
                   </div>
+                  {p.metric && <Metric value={p.metric.value} label={p.metric.label} color={a.soft} />}
                   <p className={`mt-4 leading-relaxed text-ink-soft ${p.featured ? 'max-w-3xl text-[17px]' : 'text-[15px]'}`}>{p.description}</p>
                   <div className="mt-5 flex flex-wrap gap-2">
                     {p.highlights.map((h) => (

@@ -31,6 +31,7 @@ export const research = [
       'Found that explicit conflict resolution did not beat the baseline — and showed why: agent debate reduces disagreement without resolving it.',
     ],
     stack: ['LLM agents', 'Multi-agent debate', 'Evaluation design', 'Python'],
+    metric: null as { value: string; label: string } | null,
   },
   {
     tag: 'Research Assistant · NLP Lab, HUST',
@@ -41,6 +42,7 @@ export const research = [
       'Cosine + MMR came within ~1.4 BERTScore F1 of PEGASUS while running ~5× faster.',
     ],
     stack: ['NLP', 'Summarisation', 'BERTScore', 'PEGASUS'],
+    metric: { value: '~5×', label: 'faster than PEGASUS at near-equal quality' } as { value: string; label: string } | null,
   },
 ]
 
@@ -50,7 +52,8 @@ export const projects = [
     kicker: 'Tech lead · team of 4',
     description:
       'An agentic AI system that explains medical lab results in plain language. Photos of lab reports go through OCR into a RAG pipeline with hybrid retrieval, human-in-the-loop review and safeguards against unreliable answers.',
-    highlights: ['OCR → RAG pipeline', 'Human-in-the-loop', '1,400+ tests'],
+    highlights: ['OCR → RAG pipeline', 'Human-in-the-loop', 'Hybrid retrieval'],
+    metric: { value: '1,400+', label: 'automated tests' } as { value: string; label: string } | null,
     stack: ['FastAPI', 'LangGraph', 'ChromaDB', 'OpenCV', 'Vision-LLM', 'Next.js', 'Docker'],
     link: null as string | null,
     featured: true,
@@ -61,6 +64,7 @@ export const projects = [
     description:
       'AI tools for the VinUniversity admissions website: an OCR pipeline that reads applicant documents and auto-fills application forms, and an LLM chatbot that answers admissions questions.',
     highlights: ['OCR auto-fill', 'Admissions chatbot'],
+    metric: null,
     stack: ['LLM', 'OCR', 'RAG', 'Python'],
     link: null,
     featured: false,
@@ -71,6 +75,7 @@ export const projects = [
     description:
       'Question answering over academic documents: hybrid keyword + dense retrieval fused with RRF, cross-encoder reranking, intent-based routing and multi-turn query rewriting.',
     highlights: ['Hybrid retrieval + RRF', 'Cross-encoder rerank'],
+    metric: null,
     stack: ['LangChain', 'FAISS', 'Sentence Transformers', 'FastAPI'],
     link: 'https://github.com/Chivu171/InsightAI',
     featured: false,
@@ -81,6 +86,7 @@ export const projects = [
     description:
       'An evolutionary algorithm with an adaptive mutation engine that evolves SQL-injection payloads, guided by ML-predicted bypass probability, to stress-test web application firewalls.',
     highlights: ['Evolutionary search', 'ML-guided mutation'],
+    metric: null,
     stack: ['Python', 'Random Forest', 'Decision Trees'],
     link: 'https://github.com/Chivu171/ML-WAF',
     featured: false,
